@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Информация — Геопортал</title>
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="index.html">🗺 Карта</a>
+    <a href="info.html" class="current">ℹ️ Информация</a>
+    <a href="about.html">👥 О проекте</a>
+  </nav>
+  <main class="content">
+    <h1>Информация о геопортале</h1>
+    <img src="Im.png" alt="Иллюстрация геологической карты Башкортостана" onerror="this.style.display='none'" />
+    <section class="card">
+      <h2>Что показывает карта</h2>
+      <p>Геопортал предназначен для просмотра пространственных данных Стерлибашевского района Республики Башкортостан. На карте можно переключать растровые подложки, просматривать векторные объекты, изучать атрибуты объектов и менять оформление тематических слоёв.</p>
+      <ul>
+        <li>Снимок БПЛА — файл <code>my1_rgb_fixed.tif</code>.</li>
+        <li>Спутниковые данные — <code>Landsat.tif</code> и <code>Sentinal.tif</code>.</li>
+        <li>Радарный/спутниковый слой — <code>Umbra3.tif</code>.</li>
+        <li>Векторные данные — GeoJSON-файлы точек, линий, полигонов и участков.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Источники и технологии</h2>
+      <ul>
+        <li><a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a></li>
+        <li><a href="https://openlayers.org" target="_blank" rel="noopener">OpenLayers</a></li>
+        <li><a href="https://www.usgs.gov/landsat-missions" target="_blank" rel="noopener">USGS Landsat</a></li>
+        <li><a href="https://dataspace.copernicus.eu/" target="_blank" rel="noopener">Copernicus Data Space</a></li>
+      </ul>
+    </section>
+    <a class="back-link" href="index.html">← Вернуться к карте</a>
+  </main>
+</body>
+</html>

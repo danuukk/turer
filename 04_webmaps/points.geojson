@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "points",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3857" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "1", "описание 1": "площадка для кемпинга" }, "geometry": { "type": "Point", "coordinates": [ 15569350.182109575718641, 4172112.746417951304466 ] } },
+{ "type": "Feature", "properties": { "id": "4", "описание 1": "стерлибашево" }, "geometry": { "type": "Point", "coordinates": [ 6151135.424866350367665, 7064250.506905045360327 ] } },
+{ "type": "Feature", "properties": { "id": "6", "описание 1": "юмагузино" }, "geometry": { "type": "Point", "coordinates": [ 6156270.490249695256352, 7085006.049417798407376 ] } },
+{ "type": "Feature", "properties": { "id": "7", "описание 1": "родник макашева" }, "geometry": { "type": "Point", "coordinates": [ 6131233.540243268013, 7058781.251081074588001 ] } },
+{ "type": "Feature", "properties": { "id": "8", "описание 1": "Бузат" }, "geometry": { "type": "Point", "coordinates": [ 6089559.812784638255835, 7038082.847728306427598 ] } },
+{ "type": "Feature", "properties": { "id": "9", "описание 1": "Кундряк" }, "geometry": { "type": "Point", "coordinates": [ 6172602.681922725401819, 7032071.511667306534946 ] } }
+]
+}
